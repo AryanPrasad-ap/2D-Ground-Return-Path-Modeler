@@ -94,10 +94,3 @@ The simulated effective resistance ratio is approximately 0.5, agreeing with the
 The simulation successfully reproduces the inverse relationship between copper thickness and effective resistance for the discretized resistive network.
 
 ---
-
-## Future Experiments
-
-1. Grid-resolution and numerical convergence study.
-2. Effect of ground-plane dimensions on current distribution.
-3. Effect of source and sink positions.
-4. Frequency-dependent current distribution.
